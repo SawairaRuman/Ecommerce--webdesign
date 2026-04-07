@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+  <nav class="navbar">
+    <div class="brand">
+      <div class="logo-box"><img src="img/logo-colored.png" alt=""></div>
+
+    </div>
+    <div class="search-container">
+      <input type="text" placeholder="Search" class="search-input">
+      <select class="category-select">
+        <option>All category</option>
+        <option>Automobiles</option>
+        <option>Clothes and ware</option>
+        <option>Home interior</option>
+        <option>Computer and tech</option>
+        <option>Tools,equipments</option>
+        <option>Sports and outdoor</option>
+        <option>Animals and Pets</option>
+        <option>Machinery tools</option>
+
+      </select>
+      <button class="search-btn">Search</button>
+    </div>
+    <div class="user-actions">
+      <div class="action-item"><i class="fa-solid fa-user"></i>
+        <p>Profile</p>
+      </div>
+      <div class="action-item"><i class="fa-solid fa-envelope-open-text"></i>
+        <p>Message</p>
+      </div>
+      <div class="action-item"><i class="fa-solid fa-heart"></i>
+        <p>Orders</p>
+      </div>
+      <div class="action-item"><i class="fa-solid fa-cart-shopping"></i>
+        <p>My cart</p>
+      </div>
+    </div>
+  </nav>
+  <nav class="sub-navbar">
+    <div class="nav-left">
+      <div class="dropdown-item">
+        <div class="trigger"><span>☰</span> All category</div>
+        <ul class="dropdown-menu">
+          <li><a href="./Automobiles/index.html">Automobiles</a></li>
+          <li><a href="./clothesandwear/index.html">Clothes and wear</a></li>
+          <li><a href="./homeinteriors/index.html">Home interiors</a></li>
+          <li><a href="./Computer And Tech/index.html">Computer And Tech</a></li>
+          <li><a href="">Home interior</a></li>
+          <li><a href="">Computer and tech</a></li>
+          <li><a href="">Tools,equipments</a></li>
+          <li><a href="">Sports and outdoor</a></li>
+          <li><a href="">Animals and Pets</a></li>
+          <li><a href=""> Machinery tools</a></li>
+        </ul>
+      </div>
+      <a href="./hotoffers/index.html" class="nav-link">Hot offers</a>
+      <a href="./Giftbox/clothes.html" class="nav-link">Gift boxes</a>
+      <a href="./Project/index.html" class="nav-link">Projects</a>
+      <a href="./Project/index.html" class="nav-link">Menu item</a>
+      <div class="dropdown-item">
+        <div class="trigger">Help ▼</div>
+        <ul class="dropdown-menu">
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">FAQ</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="nav-right">
+      <div class="dropdown-item">
+        <div class="trigger">English, USD ▼</div>
+        <ul class="dropdown-menu right-align">
+          <li><a href="#">German, EUR</a></li>
+          <li><a href="#">French, EUR</a></li>
+        </ul>
+      </div>
+      <div class="dropdown-item">
+        <div class="trigger">Ship to <img src="https://flagcdn.com/w20/de.png">▼</div>
+        <ul class="dropdown-menu right-align">
+          <li><a href="#">Ship to USA 🇺🇸</a></li>
+          <li><a href="#">Ship to UK 🇬🇧</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <nav class="breadcrumb-container">
+    <div class="container">
+      <ul class="breadcrumb-list">
+        <li><a href="#">Home</a></li>
+        <li class="separator">›</li>
+        <li><a href="#">Clothings</a></li>
+        <li class="separator">›</li>
+        <li><a href="#">Men's wear</a></li>
+        <li class="separator">›</li>
+        <li class="current">Summer clothing</li>
+      </ul>
+    </div>
+  </nav>
+  <div class="product-container">
+    <div class="product-view">
+
+      <div class="gallery-col">
+        <div class="main-img-box">
+          <img src="img/big.jpg" alt="">
+        </div>
+        <div class="thumbnails">
+          <img src="img/small1.jpg" class="active">
+          <img src="img/small2.jpg"> <img src="img/small4.jpg">
+          <img src="img/small2.jpg"> <img src="img/small1.jpg">
+        </div>
+      </div>
+
+      <div class="info-col">
+        <p class="stock-status">✓ In stock</p>
+        <h1>Mens Long Sleeve T-shirt Cotton Base Layer Slim Muscle</h1>
+
+        <div class="stats-row">
+          <span class="stars">★★★★★ 9.3</span>
+          <span class="dot">•</span> 32 reviews
+          <span class="dot">•</span> 154 sold
+        </div>
+
+        <div class="price-grid">
+          <div class="price-box active">
+            <h3>$98.00</h3>
+            <p>50-100 pcs</p>
+          </div>
+          <div class="price-box">
+            <h3>$90.00</h3>
+            <p>100-700 pcs</p>
+          </div>
+          <div class="price-box">
+            <h3>$78.00</h3>
+            <p>700+ pcs</p>
+          </div>
+        </div>
+
+        <div class="specs-table">
+          <div class="spec-row">
+            <div class="label">Price:</div>
+            <div class="val">Negotiable</div>
+          </div>
+          <hr class="divider">
+          <div class="spec-row">
+            <div class="label">Type:</div>
+            <div class="val">Classic shoes</div>
+          </div>
+          <div class="spec-row">
+            <div class="label">Material:</div>
+            <div class="val">Plastic material</div>
+          </div>
+          <div class="spec-row">
+            <div class="label">Design:</div>
+            <div class="val">Modern nice</div>
+          </div>
+          <hr class="divider">
+          <div class="spec-row">
+            <div class="label">Customization:</div>
+            <div class="val">Customized logo and design custom packages</div>
+          </div>
+        </div>
+      </div>
+      <aside class="supplier-col">
+        <div class="card">
+          <div class="supplier-info">
+            <div class="avatar">R</div>
+            <div>
+              <p>Supplier</p><strong>Guanjoi Trading LLC</strong>
+            </div>
+          </div>
+          <ul class="meta-list">
+            <li>🇩🇪 Germany, Berlin</li>
+            <li>🛡️ Verified Seller</li>
+            <li>🌐 Worldwide shipping</li>
+          </ul>
+          <button class="btn blue">Send inquiry</button>
+          <button class="btn white">Seller's profile</button>
+        </div>
+        <button class="save-link">♡ Save for later</button>
+      </aside>
+    </div>
+  </div>
+  <div class="box1">
+    <div class="product-tabs-container">
+      <nav class="tab-nav">
+        <button class="tab-btn active">Description</button>
+        <button class="tab-btn">Reviews</button>
+        <button class="tab-btn">Shipping</button>
+        <button class="tab-btn">About seller</button>
+      </nav>
+      <div class="tab-content">
+        <p class="description-paragraph">
+          Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore
+          magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+          consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
+          pariatur.
+          Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore
+          magna aliqua.
+        </p>
+        <table class="specifications-table">
+          <tr>
+            <td>Model</td>
+            <td>#8786867</td>
+          </tr>
+          <tr>
+            <td>Style</td>
+            <td>Classic style</td>
+          </tr>
+          <tr>
+            <td>Certificate</td>
+            <td>ISO-898921212</td>
+          </tr>
+          <tr>
+            <td>Size</td>
+            <td>34mm x 450mm x 19mm</td>
+          </tr>
+          <tr>
+            <td>Memory</td>
+            <td>36GB RAM</td>
+          </tr>
+        </table>
+        <ul class="features-checklist">
+          <li>Some great feature name here</li>
+          <li>Lorem ipsum dolor sit amet, consectetur</li>
+          <li>Duis aute irure dolor in reprehenderit</li>
+          <li>Some great feature name here</li>
+        </ul>
+      </div>
+    </div>
+    <div class="you-may-like">
+      <h3 class="widget-title">You may like</h3>
+      <div class="product-row">
+        <div class="img-box">
+          <img src="img/3.png" Men Blazers">
+        </div>
+        <div class="product-info">
+          <p class="name">Men Blazers Sets Elegant Formal</p>
+          <p class="price">$7.00 - $99.50</p>
+        </div>
+      </div>
+      <div class="product-row">
+        <div class="img-box">
+          <img src="img/polo.png" alt="Men Shirt">
+        </div>
+        <div class="product-info">
+          <p class="name">Men Shirt Sleeve Polo Contrast</p>
+          <p class="price">$7.00 - $99.50</p>
+        </div>
+      </div>
+      <div class="product-row">
+        <div class="img-box">
+          <img src="img/2.jpg" alt="Apple Watch">
+        </div>
+        <div class="product-info">
+          <p class="name">Apple Watch Series Space Gray</p>
+          <p class="price">$7.00 - $99.50</p>
+        </div>
+      </div>
+      <div class="product-row">
+        <div class="img-box">
+          <img src="img/blue.png" alt="Apple Watch">
+        </div>
+        <div class="product-info">
+          <p class="name">Apple Watch Series Space Gray</p>
+          <p class="price">$7.00 - $99.50</p>
+        </div>
+      </div>
+      <div class="product-row">
+        <div class="img-box">
+          <img src="img/5 - Copy.png" alt="Apple Watch">
+        </div>
+        <div class="product-info">
+          <p class="name">Apple Watch Series Space Gray</p>
+          <p class="price">$7.00 - $99.50</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <section class="related-products">
+    <div class="container">
+      <h3>Related products</h3>
+      <div class="products-grid">
+        <div class="product-card">
+          <div class="card-img-wrapper">
+            <img src="img/3e0d988a895e1e83befccaeafc962783f0de80c5.png" alt="Product">
+          </div>
+          <div class="card-info">
+            <p class="product-title">Xiaomi Redmi 8 Original</p>
+            <span class="product-price">$32.00-$40.00</span>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="card-img-wrapper">
+            <img src="img/9d00665ee4b654e7de1ac596c31da4b9f1994793.png" alt="Product">
+          </div>
+          <div class="card-info">
+            <p class="product-title">Xiaomi Redmi 8 Original</p>
+            <span class="product-price">$32.00-$40.00</span>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="card-img-wrapper">
+            <img src="img/whitehead.png" alt="Product">
+          </div>
+          <div class="card-info">
+            <p class="product-title">Xiaomi Redmi 8 Original</p>
+            <span class="product-price">$32.00-$40.00</span>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="card-img-wrapper">
+            <img src="img/6.png" alt="Product">
+          </div>
+          <div class="card-info">
+            <p class="product-title">Xiaomi Redmi 8 Original</p>
+            <span class="product-price">$32.00-$40.00</span>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="card-img-wrapper">
+            <img src="img/mug.png" alt="Product">
+          </div>
+          <div class="card-info">
+            <p class="product-title">Xiaomi Redmi 8 Original</p>
+            <span class="product-price">$32.00-$40.00</span>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="card-img-wrapper">
+            <img src="img/a3565d31ff34eb5b476f6a97fc3fde243beb9597.jpg" alt="Product">
+          </div>
+          <div class="card-info">
+            <p class="product-title">Xiaomi Redmi 8 Original</p>
+            <span class="product-price">$32.00-$40.00</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="promo-banner">
+    <div class="promo-content">
+      <h2>Super discount on more than 100 USD</h2>
+      <p>Have you ever finally just write dummy info</p>
+    </div>
+    <button class="promo-btn">Shop now</button>
+  </section>
+  <footer class="main-footer">
+    <div class="footer-container">
+      <!-- Brand Section -->
+      <div class="footer-brand">
+        <div class="logo">
+          <img src="img/logo-colored.png" alt="Brand Logo">
+        </div>
+        <p>Best information about the company gies here but now lorem ipsum is</p>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <div class="link-column">
+          <h4>About</h4>
+          <ul>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Find store</a></li>
+            <li><a href="#">Categories</a></li>
+            <li><a href="#">Blogs</a></li>
+          </ul>
+        </div>
+        <div class="link-column">
+          <h4>Partnership</h4>
+          <ul>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Find store</a></li>
+            <li><a href="#">Categories</a></li>
+            <li><a href="#">Blogs</a></li>
+          </ul>
+        </div>
+        <div class="link-column">
+          <h4>Information</h4>
+          <ul>
+            <li><a href="#">Help Center</a></li>
+            <li><a href="#">Money Refund</a></li>
+            <li><a href="#">Shipping</a></li>
+            <li><a href="#">Contact us</a></li>
+          </ul>
+        </div>
+        <div class="link-column">
+          <h4>For users</h4>
+          <ul>
+            <li><a href="#">Login</a></li>
+            <li><a href="#">Register</a></li>
+            <li><a href="#">Settings</a></li>
+            <li><a href="#">My Orders</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-apps">
+        <h4>Get app</h4>
+        <a href="#"><img src="img/both-removebg-preview.png" alt="App Store"></a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container-bottom">
+        <p>&copy; 2026 Ecommerce.</p>
+        <div class="lang-selector">
+          <img src="img/america flag.png" alt="USA"> English <i class="fas fa-chevron-up"></i>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>
